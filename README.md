@@ -1,4 +1,4 @@
-# Airbnb Factor Analysis
+# Airbnb Factor Analysis Project
 # Location isn't everything: host quality drives Airbnb ratings nearly twice as much
 
 A factor analysis of Washington, D.C. Airbnb reviews, testing whether the six review sub-scores reduce to fewer, clearer scores for hosts.
